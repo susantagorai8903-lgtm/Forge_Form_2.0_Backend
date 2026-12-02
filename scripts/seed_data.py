@@ -12,7 +12,7 @@ PROGRAMS = [
         "Work alongside a coach to build a thoughtful training routine around your starting point, schedule, and goals. Every session is personal, purposeful, and designed to help you keep showing up.",
         ["One-to-one coaching", "Personal fitness assessment", "Customized workout plan", "Progress check-ins"],
         "Anyone who values individual attention, whether new to training or ready for a fresh challenge.",
-        "/images/personal%20tranning.jpg",
+        "/images/personal tranning.jpg",
     ),
     (
         "Strength Training", "strength-training", "Strength Training",
@@ -44,7 +44,7 @@ PROGRAMS = [
         "Get general nutrition education and lifestyle guidance that supports your training goals. We keep it practical, non-prescriptive, and grounded in sustainable everyday habits.",
         ["General nutrition education", "Goal-oriented lifestyle support", "Habit-building ideas", "Coaching alongside your training"],
         "People looking for practical context and supportive habits to complement an active lifestyle.",
-        "/images/nutrition%20guidance.jpg",
+        "/images/nutrition guidance.jpg",
     ),
 ]
 PROGRAM_CATEGORIES = ["Personal Training", "Strength Training", "Weight Loss", "Mobility & Flexibility", "Nutrition Guidance"]

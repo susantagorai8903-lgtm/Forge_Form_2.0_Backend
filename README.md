@@ -69,6 +69,10 @@ Business events are persisted before commit and published asynchronously from th
 
 Outbox rows that exceed retry attempts remain `FAILED`; inspect them and run `python -m scripts.replay_outbox <event-id>` to requeue one. Consumer dead-letter messages require operator inspection and a deliberate replay procedure.
 
+## Cloudinary media uploads
+
+Set `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, and `CLOUDINARY_API_SECRET` in the backend environment to enable signed admin uploads. `CLOUDINARY_FOLDER` optionally selects the destination folder and defaults to `forge-form`. Keep the API secret in the backend secret store only; the protected admin signature endpoint returns a short-lived signature without exposing the secret. Leave the settings empty to disable uploads.
+
 ## Tests and checks
 
 ```powershell
